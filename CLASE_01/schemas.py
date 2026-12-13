@@ -18,9 +18,8 @@ class ChatMessage(BaseModel):
 class GenerationParams(BaseModel):
     """Parámetros para pedir una respuesta al modelo."""
 
-    temperature: float = Field(
-        default=0.7, ge=0, le=2
-    )  # ge = mayor o igual, le = menor o igual
+    # None = no se manda (los modelos nuevos de OpenAI solo aceptan 1 y Anthropic ya no la acepta)
+    temperature: float | None = Field(default=None, ge=0, le=2)  # ge = mayor o igual, le = menor o igual
     max_tokens: int = Field(default=300, gt=0)  # gt = mayor que
 
 

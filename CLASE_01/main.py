@@ -24,7 +24,7 @@ async def main():
         ),
         ChatMessage(role="user", content="¿Qué es la entropía?"),
     ]
-    params = GenerationParams(temperature=0.5, max_tokens=200)
+    params = GenerationParams(max_tokens=1000)  # sin temperature: cada modelo usa su valor por defecto
 
     # 1) Modo normal: esperamos la respuesta completa
     print("--- Modo normal ---")
