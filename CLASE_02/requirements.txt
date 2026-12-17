@@ -1,0 +1,6 @@
+openai
+anthropic
+pydantic
+pydantic-settings
+langchain-core
+langchain-anthropic
